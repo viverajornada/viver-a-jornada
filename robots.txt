@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://viver-a-jornada.pages.dev/sitemap.xml
